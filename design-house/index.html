@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design House Renovations</title>
+    <link rel="stylesheet" href="common/reset.css">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+<header class="header">
+    <img src="images/logo.svg" alt="Design House Renovations">
+    <input type="checkbox" id="menuToggle" class="menuBtn">
+    <nav class="navMenu">
+        <ul>
+            <li><a href="#concept">コンセプト</a></li>
+            <li><a href="#service">サービス</a></li>
+            <li><a href="#flow">施工の流れ</a></li>
+            <li><a href="#faq">よくあるご質問</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+    </nav>
+    <label for="menuToggle" class="hamburger">
+        <span class="navicon"></span>
+    </label>
+</header>
+    <div class="mv">
+        <img src="images/maskGroup.png" alt="メインビジュアル" class="mvPc">
+        <img src="images/hero3.png" alt="メインビジュアル" class="mvSp">
+    </div>
+    <div class="concept" id="concept">
+        <h1>CONCEPT</h1>
+        <p class="subtitle">コンセプト</p>
+        <h2>家族が笑顔になれる場所</h2>
+        <p class="text">家族が集う、温かく居心地の良い空間づくりを目指して、幅広い年代の方に安心して過ごしていただける空間づくりや、お手入れ<br>
+            のしやすい素材を使用したリフォームをご提案いたします。</p>
+     </div>
+     <div class="service" id="service">
+        <h2>SERVICE</h2>
+        <p class="subtitle">サービス</p>
+         <div class="serviceList">
+            <div class="serviceItem">
+                <img src="images/list1.png" alt="湯舟">
+            <h3>浴室</h3>
+            <p>ご家族が一緒に入れる広めの浴槽や手すり等、安全性に配慮しています。</p>
+            <a href="#">more</a>
+        </div>
+        <div class="serviceItem">
+            <img src="images/list2.png" alt="リビング">
+            <h3>リビング</h3>
+            <p>照明や家具の配置等、くつろぎやすい空間づくりを大切にしています。</p>
+            <a href="#">more</a>
+        </div>
+         <div class="serviceItem">
+            <img src="images/list3.png" alt="キッチン">
+            <h3>キッチン</h3>
+            <p>機能性だけでなく、デザイン性にもこだわっております。</p>
+            <a href="#">more</a>
+         </div>
+        </div>
+    </div>
+         <div class="flow" id="flow">
+            <h2>FLOW</h2>
+            <p class="subtitle">施工の流れ</p>
+          <ol class="flowList">
+            <li class="flowItem flowItem1">
+                <div class="flowBox"><span>ご</span><span>相</span><span>談</span></div>
+            </li>
+            <li class="flowItem flowItem2">
+                <div class="flowBox"><span>現</span><span>地</span><span>調</span><span>査</span></div>
+            </li>
+            <li class="flowItem flowItem3">
+                <div class="flowBox"><span>お</span><span>見</span><span>積</span><span>り</span></div>
+            </li>
+            <li class="flowItem flowItem4">
+                <div class="flowBox"><span>ご</span><span>契</span><span>約</span></div>
+            </li>
+            <li class="flowItem flowItem5">
+                <div class="flowBox"><span>施</span><span>工</span></div>
+            </li>
+            <li class="flowItem flowLast">
+                <div class="flowBox"><span>お</span><span>引</span><span>渡</span><span>し</span></div>
+            </li>
+        </ol>
+        </div>
+   <div class="faq" id="faq">
+        <h2>Q&A</h2>
+        <p class="subtitle">よくあるご質問</p>
+
+        <div class="faqList">
+            <div class="faqItem">
+                <p class="faqQ">見積もりは無料ですか?</p>
+                <p class="faqA">はい。お見積りは無料で承っております。ホームページよりお気軽にお問い合わせください。</p>
+            </div>
+            <div class="faqItem">
+                <p class="faqQ">普段通り生活をしながらのリフォーム工事は可能ですか?</p>
+                <p class="faqA">はい。もちろん可能です。工事中の箇所は、何日間か使用できなくなる場合もございますのであらかじめご了承ください。大型リフォームの場合には、仮住まいもお薦めしております。</p>
+            </div>
+        </div>
+    </div>
+   <div class="contact" id="contact">
+        <form class="contactForm">
+        <h2>CONTACT</h2>
+        <p class="subtitle">お問い合わせ</p>
+            <p class="radioRow">
+                <span class="label">お問い合わせ種別<span class="required">必須</span></span>
+                <label class="radio"><input type="radio" name="attend" value="資料請求">資料請求</label>
+                <label class="radio"><input type="radio" name="attend" value="ご相談">ご相談</label>
+            </p>
+            <p><span class="label">お名前<span class="required">必須</span></span><input type="text" name="userName"></p>
+            <p><span class="label">フリガナ<span class="required">必須</span></span><input type="text" name="userKana"></p>
+            <p><span class="label">電話番号<span class="required">必須</span></span><input type="text" name="tel"></p>
+            <p><span class="label">住所<span class="required">必須</span></span><span class="zipRow">〒<input type="text" name="zip" class="zip"></span></p>
+            <p class="addressRow"><input type="text" name="address" class="address"></p>
+            <p><span class="label">メールアドレス<span class="required">必須</span></span><input type="email" name="mail"></p>
+            <p><span class="label">メールアドレス（確認用）<span class="required">必須</span></span><input type="email" name="mailConfirm"></p>
+            <p class="textareaRow"><span class="label">お問い合わせ内容</span><textarea name="message"></textarea></p>
+             <p class="submit"><button type="submit">入力内容を確認する</button></p>
+        </form>
+    </div>
+    <footer>
+        <a href="#" class="pagetop"></a>
+        <p class="copyright">&copy;2023 Design House Renovations</p>
+    </footer>
+</body>
+</html>

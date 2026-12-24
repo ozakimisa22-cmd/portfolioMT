@@ -1,0 +1,359 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Hiragino Maru Gothic ProN", "Meiryo", sans-serif;
+    line-height: 1.8;
+    color: #98514B;
+    background: #ffffff;
+}
+
+.mv {
+    position: relative;
+    border-bottom: 4px solid #F9C1CF;
+}
+
+.mv .mv-img {
+    display: block;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.mv .mv-img-sp {
+    display: none;
+}
+
+.mv-inner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 46%;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.mv-sub {
+    margin: 0 0 8px;
+    font-size: clamp(0.8rem, 1.6vw, 1.2rem);
+    letter-spacing: 0.3em;
+    color: #EE7FA0;
+    font-weight: bold;
+}
+
+.mv h1 {
+    margin: 0 0 24px;
+    font-size: clamp(1.4rem, 3.4vw, 3rem);
+    letter-spacing: 0.06em;
+    color: #EE7FA0;
+}
+
+.mv-text {
+    margin: 0 0 32px;
+    font-size: clamp(0.8rem, 1.5vw, 1.2rem);
+}
+
+.mv-button {
+    display: inline-block;
+    padding: 12px 40px;
+    font-size: clamp(0.85rem, 1.4vw, 1.1rem);
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+    background: #EE7FA0;
+    border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(238, 127, 160, 0.3);
+    transition: background 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.mv-button:hover {
+    background: #D9577F;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(238, 127, 160, 0.4);
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 16px 64px;
+}
+
+section {
+    margin-bottom: 64px;
+}
+
+h2 {
+    margin: 0 0 24px;
+    padding-bottom: 8px;
+    text-align: center;
+    font-size: 1.4rem;
+    letter-spacing: 0.1em;
+    color: #EE7FA0;
+    border-bottom: 3px dotted #F9C1CF;
+}
+
+h3 {
+    margin: 24px 0 8px;
+    font-size: 1.1rem;
+    color: #EE7FA0;
+}
+
+#skills h3 {
+    padding-left: 10px;
+    border-left: 5px solid #F9C1CF;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+li {
+    padding: 4px 16px;
+    font-size: 0.95rem;
+    color: #D9577F;
+    background: #FFF3F6;
+    border: 2px solid #F9C1CF;
+    border-radius: 999px;
+}
+
+.works-list {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    background: #ffffff;
+    border: 2px solid #F9C1CF;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(238, 127, 160, 0.2);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #FFF3F6;
+}
+
+.card-text {
+    padding: 20px;
+}
+
+.card-text h3 {
+    margin-top: 0;
+}
+
+.card-text strong {
+    color: #EE7FA0;
+}
+
+.card-text a {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 8px 24px;
+    color: #ffffff;
+    text-decoration: none;
+    background: #EE7FA0;
+    border-radius: 999px;
+    transition: background 0.3s;
+}
+
+.card-text a:hover {
+    background: #D9577F;
+}
+
+.section-note {
+    margin: 0 0 16px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.business-list {
+    justify-content: center;
+}
+
+.business-role {
+    max-width: 560px;
+    margin: 24px auto 0;
+    padding: 20px 24px;
+    background: #FFF3F6;
+    border: 2px solid #F9C1CF;
+    border-radius: 16px;
+}
+
+.business-role p {
+    margin: 0 0 12px;
+    text-align: center;
+    font-size: 1.05rem;
+    color: #EE7FA0;
+}
+
+.role-list {
+    display: block;
+}
+
+.role-list li {
+    position: relative;
+    margin: 0;
+    padding: 4px 0 4px 20px;
+    font-size: 0.95rem;
+    color: #98514B;
+    background: none;
+    border: none;
+    border-radius: 0;
+}
+
+.role-list li::before {
+    content: "";
+    position: absolute;
+    top: 0.95em;
+    left: 4px;
+    width: 8px;
+    height: 8px;
+    background: #F9C1CF;
+    border-radius: 50%;
+}
+
+.closing {
+    margin: 0;
+    text-align: center;
+}
+
+.footer {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 32px 16px;
+    text-align: center;
+    background: #F9C1CF;
+}
+
+.footer-note {
+    max-width: 700px;
+    margin: 0 auto 16px;
+    font-size: 0.9rem;
+    color: #98514B;
+}
+
+.footer-copy {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #98514B;
+}
+
+.sp-br {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: 32px 16px 48px;
+    }
+
+    section {
+        margin-bottom: 48px;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    .card-text {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .mv .mv-img-pc {
+        display: none;
+    }
+
+    .mv .mv-img-sp {
+        display: block;
+    }
+
+    .mv-inner {
+        width: 100%;
+        height: 44%;
+        padding: 0 16px;
+    }
+
+    .mv-sub {
+        margin: 0 0 4px;
+        font-size: 0.9rem;
+    }
+
+    .mv h1 {
+        margin: 0 0 12px;
+        font-size: 1.6rem;
+        line-height: 1.4;
+        letter-spacing: 0.04em;
+    }
+
+    .mv-text {
+        margin: 0 0 20px;
+        font-size: 0.9rem;
+        line-height: 1.7;
+    }
+
+    .mv-button {
+        padding: 10px 32px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .sp-br {
+        display: block;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    li {
+        padding: 3px 12px;
+        font-size: 0.85rem;
+    }
+
+    .card-text {
+        padding: 14px;
+    }
+
+    .card-text a {
+        display: block;
+        text-align: center;
+    }
+
+    .business-role {
+        padding: 16px;
+    }
+
+    .footer {
+        padding: 24px 16px;
+    }
+
+    .footer-note {
+        font-size: 0.8rem;
+    }
+}

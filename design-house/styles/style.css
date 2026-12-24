@@ -1,0 +1,846 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;600&display=swap');
+body {
+    font-family: "Noto Serif JP", serif;
+    color: #333;
+    padding-top: 100px;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2.8vw;
+    height: 100px;
+    z-index: 101;
+    background-color: #fff;
+}
+.concept, .service, .flow, .faq, .contact {
+    scroll-margin-top: 100px;
+}
+.header img{
+    width: 30vw;
+    max-width: 300px;
+    height: auto;
+}
+footer{
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    margin-top: 120px;
+    height: 58px;
+    position: relative;
+    line-height: 58px;
+}
+.pagetop {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 58px;
+    height: 58px;
+    background-color: #333;
+}
+.pagetop::before {
+    content: "";
+    position: absolute;
+    top: 24px;
+    left: 19px;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #fff;
+    transform: rotate(45deg);
+}
+.pagetop::after {
+    content: "";
+    position: absolute;
+    top: 33px;
+    left: 0;
+    width: 58px;
+    height: 25px;
+    background-color: #333;
+}
+.mvSp{
+    display: none;
+}
+.mv img{
+    width: 100%;
+    height: auto;
+}
+.navMenu ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: nowrap;
+}
+.navMenu li {
+    margin: 0 0.6vw;
+}
+.navMenu a:hover {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* hamburger */
+.menuBtn {
+    display: none;
+}
+.hamburger {
+    display: none;
+    width: 31px;
+    padding: 10px 0;
+}
+.hamburger .navicon {
+    display: block;
+    position: relative;
+    width: 31px;
+    height: 2px;
+    background: #B71B26;
+    transition: background .4s ease-out;
+}
+.hamburger .navicon::before,
+.hamburger .navicon::after {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #B71B26;
+    transition: all .4s ease-out;
+}
+.hamburger .navicon::before {
+    top: 10px;
+}
+.hamburger .navicon::after {
+    top: -10px;
+}
+.serviceItem a {
+    position: relative;
+    top: 0;
+    transition: top .3s;
+    display: block;
+    width: 100%;
+    text-align: right;
+    padding-top: 20px;
+    font-family: "Noto Sans JP", sans-serif;
+}
+.serviceItem a:hover {
+    top: -4px;
+    color: #B71B26;
+}
+.serviceItem a:hover::after{
+    border-color: rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgb(183, 27, 38);
+}
+.concept {
+    padding-top: 160px;
+    text-align: center;
+}
+.concept h1{
+    font-family: "Noto Serif JP", serif;
+    font-weight: 600;
+    font-size: 40px;
+    letter-spacing: 0.1em;
+    text-align: center;
+}
+.concept p.subtitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 16px;
+    letter-spacing: 0.2em;
+}
+.concept p.subtitle::before,
+.concept p.subtitle::after{
+    content: "";
+    width: 45px;
+    height: 1px;
+    background-color: #333;
+}
+.concept h2{
+    margin-top: 40px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    letter-spacing: 0.15em;
+    text-align: center;
+}
+.concept p.text{
+    display: inline-block;
+    vertical-align: top;
+    max-width: 90%;
+    margin: 15px auto 0;
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 16px;
+    letter-spacing: 0.1em;
+    line-height: 2;
+    text-align: left;
+}
+.serviceList{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1140px;
+    margin: 48px auto 160px;
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+.service h2{
+    font-family: "Noto Serif JP", serif;
+    font-weight: 600;
+    font-size: 40px;
+    letter-spacing: 0.1em;
+    text-align: center;
+    padding-top: 160px;
+}
+.service .subtitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 16px;
+    letter-spacing: 0.2em;
+}
+.service p.subtitle::before,
+.service p.subtitle::after{
+    content: "";
+    width: 45px;
+    height: 1px;
+    background-color: #333;
+}
+.service .serviceList .serviceItem h3{
+    font-size: 30px;
+    text-align: center;
+    width: 100%;
+    padding-top: 20px;
+}
+.service .serviceList .serviceItem{
+    width: 30%;
+    max-width: 351px;
+}
+.serviceItem img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.serviceItem p {
+    width: 100%;
+    text-align: left;
+    padding-top: 20px;
+    font-size: 16px;
+    font-family: "Noto Sans JP", sans-serif;
+}
+.serviceItem a::after {
+    content: "";
+    display: inline-block;
+    margin-left: 6px;
+    border-style: solid;
+    border-width: 5px 0 5px 8px;
+    border-color: rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgb(51, 51, 51);
+}
+.flow{
+    background-color:rgba(34, 62, 105, 0.05);
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+.flowList {
+    display: flex;
+    justify-content: space-between;
+    width: 910px;
+    max-width: 90%;
+    margin: 45px auto 0;
+    list-style-type: none;
+    padding: 0;
+}
+.flow h2{
+    font-family: "Noto Serif JP", serif;
+    font-weight: 600;
+    font-size: 40px;
+    letter-spacing: 0.1em;
+    text-align: center;
+}
+.flow p.subtitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 16px;
+    letter-spacing: 0.2em;
+    color: #B71B26;
+}
+.flow p.subtitle::before,
+.flow p.subtitle::after{
+    content: "";
+    width: 45px;
+    height: 1px;
+    background-color: #B71B26;
+    margin: 0 10px;
+}
+.flowItem {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-basis: 18.6%;
+}
+.flowBox {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    width: 60px;
+    height: 280px;
+    border-radius: 30px;
+    background-color: #333;
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 24px;
+    line-height: 1.2;
+    color: #fff;
+    text-align: center;
+}
+.flowBox span {
+    width: 100%;
+}
+.flowItem::after {
+    content: "";
+    width: 0;
+    height: 0;
+    margin: 0 auto;
+    border-style: solid;
+    border-width: 30px 0 30px 30px;
+    border-color: rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgb(183, 27, 38);
+}
+.flowLast::after {
+    display: none;
+}
+.flow .flowList .flowItem1::after { border-left-color: rgba(183, 27, 38, 0.6); }
+.flow .flowList .flowItem2::after { border-left-color: rgba(183, 27, 38, 0.7); }
+.flow .flowList .flowItem3::after { border-left-color: rgba(183, 27, 38, 0.8); }
+.flow .flowList .flowItem4::after { border-left-color: rgba(183, 27, 38, 0.9); }
+.flow .flowList .flowItem5::after { border-left-color: rgba(183, 27, 38, 1); }
+
+.concept p.subtitle::before,
+.concept p.subtitle::after,
+.service p.subtitle::before,
+.service p.subtitle::after,
+.flow p.subtitle::before,
+.flow p.subtitle::after,
+.faq p.subtitle::before,
+.faq p.subtitle::after,
+.contact p.subtitle::before,
+.contact p.subtitle::after {
+    margin: 0 10px;
+}
+.faq{
+    padding-top: 120px;
+    background-color: #fff;
+}
+.faq h2{
+    font-family: "Noto Serif JP", serif;
+    font-weight: 600;
+    font-size: 40px;
+    letter-spacing: 0.1em;
+    text-align: center;
+}
+.faq .subtitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 16px;
+    letter-spacing: 0.2em;
+}
+.faq p.subtitle::before,
+.faq p.subtitle::after{
+    content: "";
+    width: 45px;
+    height: 1px;
+    background-color: #333;
+}
+.faqList{
+    font-family: "Noto Sans JP", sans-serif;
+    line-height: 35px;
+    font-size: 20px;
+    width: 1020px;
+    max-width: 90%;
+    margin: 50px auto 0;
+}
+.faqItem{
+    margin-bottom: 48px;
+}
+.faqQ::before,
+.faqA::before{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    font-family: "Noto Serif JP", serif;
+    font-weight: 600;
+    font-size: 28px;
+    letter-spacing: 0;
+    line-height: 1;
+    color: #fff;
+    padding-bottom: 4px;
+    margin: 0 15px 0 0;
+}
+.faqQ,
+.faqA{
+    display: flex;
+    align-items: center;
+}
+.faqQ::before {
+    content: "Q.";
+    background-color: #333;
+}
+.faqA::before{
+    content: "A.";
+    background-color: #B71B26;
+}
+.faqA {
+    margin-top: 10px;
+}
+.contact{
+    padding-top: 120px;
+    background-color: rgba(34, 62, 105, 0.15);
+    padding-bottom: 30px;
+}
+.contact h2{
+    font-family: "Noto Serif JP", serif;
+    font-weight: 600;
+    font-size: 40px;
+    letter-spacing: 0.1em;
+    text-align: center;
+}
+.contact .subtitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 16px;
+    letter-spacing: 0.2em;
+}
+.contact p.subtitle::before,
+.contact p.subtitle::after{
+    content: "";
+    width: 45px;
+    height: 1px;
+    background-color: #333;
+}
+.contactForm{
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 40px 50px;
+    margin: 50px auto 0;
+    box-sizing: border-box;
+    width: 800px;
+    max-width: 90%;
+}
+.contactForm p{
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.contactForm p.subtitle{
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+}
+.contactForm .radioRow{
+    margin-top: 30px;
+}
+.contactForm input[type="text"],
+.contactForm input[type="email"],
+.contactForm textarea{
+    background-color: #fff;
+    border: none;
+    width: 280px;
+    height: 28px;
+    padding: 0 8px;
+}
+.contactForm input[type="text"]:hover,
+.contactForm input[type="email"]:hover,
+.contactForm textarea:hover{
+    box-shadow: 0 0 4px rgba(51, 51, 51, 0.5);
+}
+.contactForm textarea{
+    width: 440px;
+    height: 200px;
+}
+.contactForm .required{
+    display: inline-block;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    width: 36px;
+    height: 16px;
+    line-height: 16px;
+    padding: 0;
+    margin-left: 6px;
+    border-radius: 5px;
+    background-color: #B71B26;
+    color: #fff;
+    font-size: 10px;
+    text-align: center;
+}
+.contactForm .label{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 230px;
+    margin: 0 16px 0 0;
+    font-weight: 700;
+}
+.contactForm .radio{
+    padding: 0 20px 0 0;
+}
+.contactForm input.address{
+    width: 280px;
+}
+.contactForm .textareaRow{
+    align-items: flex-start;
+}
+.contactForm .addressRow{
+    padding-left: 246px;
+}
+.contactForm .textareaRow .label{
+    align-items: flex-start;
+}
+.contactForm input.zip{
+    width: 100px;
+}
+form{
+    font-family: "Noto Sans JP", sans-serif;
+    margin: 50px auto 0;
+}
+form p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.submit{
+    color: #fff;
+    font-family: "Noto Serif JP", serif;
+    border: none;
+    justify-content: center;
+}
+.submit button{
+    background-color: #333;
+    color: #fff;
+    padding: 12px 40px;
+    border: 2px solid #333;
+    transition: all 0.6s ease;
+}
+.submit button::after{
+    content: "";
+    display: inline-block;
+    margin: 2px 0 0 8px;
+    border-width: 8px 0 8px 12px;
+    border-color: rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgb(255, 255, 255);
+    transition: border-color 0.6s ease;
+}
+.submit button:hover{
+    background-color: #fff;
+    color: #333;
+}
+.submit button:hover::after{
+    border-color: rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgb(51, 51, 51);
+}
+@media (max-width: 768px) {
+    body{
+        padding-top: 60px;
+    }
+    .concept, .service, .flow, .faq, .contact {
+    scroll-margin-top: 60px;
+    }
+    .header {
+        padding: 0 15px;
+        height: 60px;
+    }
+    .header img {
+        width: 220px;
+        max-width: none;
+    }
+    .mvPc{
+        display: none;
+    }
+    .mvSp{
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    /* hamburger */
+    .hamburger {
+        display: block;
+        position: fixed;
+        top: 15px;
+        right: 15px;
+        z-index: 102;
+    }
+    /* menu */
+    .navMenu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 0;
+        overflow: hidden;
+        background-color: rgba(255, 255, 255, 0.85);
+        transition: height .6s;
+        z-index: 1;
+    }
+    .navMenu ul {
+        display: block;
+        padding: 60px 0 0;
+    }
+    .navMenu li {
+        margin: 0;
+        border: none;
+        padding: 0;
+        text-align: center;
+        line-height: 64px;
+    }
+    .navMenu a {
+        display: block;
+        font-size: 16px;
+        letter-spacing: 0.1em;
+        color: #333;
+        text-decoration: none;
+    }
+    .menuBtn:checked ~ .navMenu {
+        height: 100%;
+    }
+    .menuBtn:checked ~ .hamburger .navicon {
+        background: rgba(0, 0, 0, 0);
+    }
+    .menuBtn:checked ~ .hamburger .navicon::before {
+        transform: rotate(-45deg);
+        top: 0;
+    }
+    .menuBtn:checked ~ .hamburger .navicon::after {
+        transform: rotate(45deg);
+        top: 0;
+    }
+
+    .concept{
+        padding-top: 50px;
+        padding-bottom: 40px;
+    }
+    .concept h1{
+        font-size: 32px;
+    }
+    .concept p.subtitle{
+        color: #333;
+    }
+    .concept p.subtitle::before,
+    .concept p.subtitle::after{
+        background-color: #333;
+    }
+    .concept h2{
+        margin-top: 30px;
+        font-size: 20px;
+    }
+    .concept p.text{
+        width: auto;
+        max-width: none;
+        margin: 15px 20px 0;
+        font-size: 16px;
+        line-height: 2;
+    }
+    .concept p.text br{
+        display: none;
+    }
+    .service h2 {
+        padding-top: 50px;
+        font-size: 32px;
+    }
+    .serviceList {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        margin: 30px auto 60px;
+        padding: 0;
+    }
+    .service .serviceList .serviceItem {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 40px;
+    }
+    .serviceItem img {
+        width: 100%;
+        height: auto;
+    }
+    .service .serviceList .serviceItem h3 {
+        width: 100%;
+        font-size: 18px;
+        text-align: center;
+        padding-top: 15px;
+    }
+    .serviceItem p {
+        width: 100%;
+        text-align: left;
+        padding-top: 15px;
+        font-size: 16px;
+        line-height: 1.7;
+        letter-spacing: 0.1em;
+    }
+    .flow h2{
+        font-size: 32px;
+    }
+    .flow .flowList{
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        margin: 30px auto 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .flow .flowList .flowItem{
+        display: block;
+        width: 100%;
+        flex-basis: auto;
+        margin: 0;
+        padding: 0;
+    }
+    .flow .flowList .flowItem .flowBox{
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+        box-sizing: border-box;
+        width: 280px;
+        height: 40px;
+        margin: 0 auto;
+        border-radius: 20px;
+        font-size: 16px;
+        letter-spacing: 0.1em;
+    }
+    .flow .flowList .flowItem .flowBox span{
+        width: auto;
+    }
+    .flow .flowList .flowItem::after {
+        display: block;
+        content: "";
+        margin: 10px auto;
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-width: 12px 12px 0 12px;
+        border-color: rgb(183, 27, 38) rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgba(0, 0, 0, 0);
+    }
+    .flow .flowList .flowItem1::after { border-top-color: rgba(183, 27, 38, 0.6); }
+    .flow .flowList .flowItem2::after { border-top-color: rgba(183, 27, 38, 0.7); }
+    .flow .flowList .flowItem3::after { border-top-color: rgba(183, 27, 38, 0.8); }
+    .flow .flowList .flowItem4::after { border-top-color: rgba(183, 27, 38, 0.9); }
+    .flow .flowList .flowItem5::after { border-top-color: rgba(183, 27, 38, 1); }
+    .flow .flowList .flowLast::after {
+        display: none;
+    }
+    /* Q&A */
+    .faq{
+        padding-top: 60px;
+    }
+    .faq h2{
+        font-size: 32px;
+    }
+    .faqList{
+        width: auto;
+        max-width: none;
+        margin: 30px 20px 0;
+        font-size: 16px;
+        line-height: 1.5;
+        letter-spacing: 0.1em;
+    }
+    .faqQ,
+    .faqA{
+        align-items: flex-start;
+    }
+    .faqQ::before,
+    .faqA::before{
+        min-width: 36px;
+        height: 36px;
+        font-size: 18px;
+        padding-bottom: 2px;
+        margin: 0 12px 0 0;
+    }
+    .faqA{
+        margin-top: 20px;
+    }
+    /* contact */
+    .contact{
+        padding-top: 60px;
+        padding-bottom: 40px;
+    }
+    .contact h2{
+        font-size: 32px;
+    }
+    .contactForm{
+        width: auto;
+        max-width: none;
+        margin: 30px 0 0;
+        padding: 0 15px;
+        background-color: rgba(0, 0, 0, 0);
+    }
+    .contactForm p{
+        display: block;
+        align-items: stretch;
+        margin-bottom: 24px;
+    }
+    .contactForm .radioRow{
+        display: block;
+        text-align: center;
+        padding-top: 20px;
+    }
+    .contactForm .radioRow .label{
+        display: flex;
+        justify-content: center;
+        margin: 0 0 10px;
+    }
+    .contactForm .radioRow .radio{
+        display: inline-block;
+        padding: 0 15px;
+        font-size: 16px;
+    }
+    .contactForm .label{
+        display: flex;
+        justify-content: center;
+        width: auto;
+        margin: 0 0 10px;
+        font-size: 16px;
+    }
+    .contactForm input[type="text"],
+    .contactForm input[type="email"],
+    .contactForm textarea {
+        width: 100%;
+        height: 30px;
+        box-sizing: border-box;
+    }
+    .contactForm textarea{
+        height: 120px;
+    }
+    .contactForm input.zip{
+        width: 125px;
+    }
+    .contactForm input.address{
+        width: 100%;
+    }
+    .contactForm .addressRow{
+        padding: 0 0 0 0;
+    }
+    .contactForm .textareaRow{
+        align-items: stretch;
+    }
+    .contactForm .submit{
+        display: block;
+        text-align: center;
+    }
+    .contactForm .zipRow{
+        display: block;
+    }
+    .contactForm .zipRow input.zip{
+        margin: 0 0 0 6px;
+    }
+    .contactForm .required{
+        margin: 0 0 0 6px;
+    }
+}
